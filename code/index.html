@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <script src="https://kit.fontawesome.com/29efbe5fa8.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <div id="header">
+        <div class="sidebar">
+            <nav class="list">
+                <ul id="sidemenu" class="arrange">
+                    <li><a href="#content" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#ach-pr">Achievements</a></li>
+                    <li><a href="#contact">Contact Me</a></li>
+                    <li class="close-item">
+                        <button type="button" class="icon-btn" aria-label="Close menu" onclick="closemenu()">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </li>
+                </ul>
+                <button type="button" id="on" class="icon-btn" aria-label="Open menu" onclick="openmenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+
+        <!-- ## HOME PAGE ## -->
+        <div id="content">
+            <div class="intro">
+                <h3 class="head">Hey There!</h3>
+                <h1 class="head">I am Rameeza Syed</h1>
+                <div class="details">
+                    <p>A graduating student; <span>Learner </span> and<br> a <span>Tech </span>and <span>Literature</span> enthusiast.</p>
+                    <p>Welcome to my Portfolio!</p>
+                </div>
+            </div>
+
+            <a class="btn-link" href="../image/resume-rameeza.pdf" target="_blank" rel="noopener noreferrer">My Resume</a>
+            <br><br>
+
+            <div class="icons">
+                <a href="https://www.facebook.com/ramy7syed" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/ramy_literary" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/literary-ramy?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.ramywritings.wordpress.com" target="_blank" rel="noopener noreferrer" aria-label="WordPress"><i class="fa-brands fa-wordpress"></i></a>
+            </div>
+            <div class="circle" role="img" aria-label="Profile portrait"></div>
+        </div>
+    </div>
+
+    <!-- ## ABOUT SECTION ## -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="col1">
+                    <img src="../image/about.png" alt="About illustration">
+                </div>
+                <div class="col2">
+                    <h1 class="title">About Me</h1>
+                    <ul class="ab-list">
+                        <li><span>Age : </span>23 y/o</li>
+                        <li><span>DOB : </span>15 May 2003</li>
+                        <li><span>City : </span>Lucknow, U.P.</li>
+                    </ul>
+                    <br>
+                    <p class="ab">
+                        I am a tech enthusiast as well as a bibliophile and a writer. <br>
+                        Literature excites me so much and coding is my passion. <br>
+                        My talent is that I can frame my feelings into poems.
+                        Also, my skills lie in HTML, CSS, C#, JAVA &amp; Python programming as well as in AI/ML algorithms. <br>
+                        Currently, I am a student and developing my skills in computer science.
+                    </p>
+                </div>
+            </div>
+
+            <div class="tab">
+                <button type="button" class="tab-links act" onclick="opentab(event, 'education')">Education</button>
+                <button type="button" class="tab-links" onclick="opentab(event, 'skills')">Skills</button>
+                <button type="button" class="tab-links" onclick="opentab(event, 'experience')">Experience</button>
+            </div>
+
+            <!-- ## Education ## -->
+            <div class="tab-contents active-tab" id="education">
+                <ul class="det">
+                    <li><span>Post Graduation</span><br>MCA (2025-2027) - Jamia Hamdard University, New Delhi</li>
+                    <li><span>Under Graduation</span><br>BCA (2022-2025) - University of Lucknow</li>
+                    <li><span>Training</span><br>AI/ML Trainee (Oct 2023 - Dec 2023) - LogicPro InfoSystems</li>
+                    <li><span>Intermediate</span><br>ISC Board (2020-2021) - Nirmala Convent Inter College</li>
+                    <li><span>High School</span><br>ICSE Board (2018-2019) - Enfant India International School</li>
+                </ul>
+            </div>
+
+            <!-- ## Skills ## -->
+            <div class="tab-contents" id="skills">
+                <ul class="det">
+                    <li><span>Communication</span><br>English speaking and writing</li>
+                    <li><span>Coding</span><br>C#, JAVA, Python, HTML and CSS languages</li>
+                    <li><span>Literature</span><br>Poems and Content writing</li>
+                    <li><span>Editing</span><br>Picture and Video Editing</li>
+                    <li><span>Other Tech skills</span><br>Web Development and AI/ML</li>
+                </ul>
+            </div>
+
+            <!-- ## Experience ## -->
+            <div class="tab-contents" id="experience">
+                <ul class="det">
+                    <li><span>Orchids The International School</span><br>TGT Coding and Robotics (Dec 2026 - Present)</li>
+                    <li><span>Mother Mariam Global School</span><br>PGT Computer Science (Dec 2025 - Aug 2026)</li>
+                    <li><span>PlanetSpark</span><br>Educator (Nov 2024 - Jan 2025) - English</li>
+                    <li><span>Muskurahat Foundation</span><br>Internship (Nov 2024 - Mar 2025) - Crowdfunding Intern</li>
+                    <li><span>Arun Study Foundation</span><br>Teacher (Sept 2024 - Nov 2024) - English, Computer Science and Maths</li>
+                    <li><span>InternPe</span><br>Internship (Aug 2024 - Sept 2024) - AI/ML Intern</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- ## ACHIEVEMENTS ## -->
+    <div id="ach-pr">
+        <div class="container">
+            <div class="ach">
+                <div class="rows">
+                    <div class="column1">
+                        <h1 class="title">My Achievements</h1>
+                        <div class="ach-list">
+                            <ul>
+                                <li><span>English Language Aptitude Test</span><br>Certified English Educator (2025) - PlanetSpark</li>
+                                <li><span>Euphoria Global Poetry Fest</span><br>Top Writer (2025) - Blue Star Publication</li>
+                                <li><span>Short Film making Competition</span><br>1<sup>st</sup> runner up (2023) - Ambalika Institute of Management and Technology</li>
+                                <li><span>Wall Painting Competition</span><br>2<sup>nd</sup> runner up (2022) - Ambalika Institute of Management and Technology</li>
+                                <li><span>JAVA Quiz Competition</span><br>Secured 1<sup>st</sup> position (2021) - ProProfs Quizzes</li>
+                                <li><span>Open Mic event</span><br>Secured 1<sup>st</sup> position (2020) - ExploreYou, Lucknow</li>
+                                <li><span>Student of the year</span><br>2019 - Enfant India International School</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="column2">
+                        <img src="../image/ach.png" alt="Achievements illustration">
+                    </div>
+                </div>
+            </div>
+
+            <div class="proj">
+                <h1 class="proj-tit">VIEW MY PROJECTS</h1>
+                <div class="proj-list">
+                    <ul>
+                        <li><a href="calculator.html" target="_blank" rel="noopener noreferrer">ARITHMETIC CALCULATOR</a></li>
+                        <li><a href="ipl.html" target="_blank" rel="noopener noreferrer">IPL FINAL SCORE PREDICTION MODEL</a></li>
+                        <li><a href="https://www.github.com/ramy-syed" target="_blank" rel="noopener noreferrer">VIEW MY GITHUB PROFILE</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ## CONTACT ME SECTION ## -->
+    <div id="contact">
+        <div class="container">
+            <h1 class="title">Reach out to me</h1>
+            <div class="contact-list">
+                <div>
+                    <a href="https://whatsapp.com/channel/0029VaFrdNo8kyySkZ6lJn3a" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://whatsapp.com/channel/0029VaFrdNo8kyySkZ6lJn3a" target="_blank" rel="noopener noreferrer"><p>Join my WhatsApp Community</p></a>
+                </div>
+                <div>
+                    <a href="https://www.linkedin.com/in/literary-ramy?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://www.linkedin.com/in/literary-ramy?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer"><p>Connect with me on LinkedIn</p></a>
+                </div>
+                <div>
+                    <a href="mailto:rameezasyeda9@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="mailto:rameezasyeda9@gmail.com"><p>Contact me on mail</p></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const tablinks = document.getElementsByClassName("tab-links");
+        const tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(evt, tabname) {
+            for (const tablink of tablinks) {
+                tablink.classList.remove("act");
+            }
+            for (const tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            if (evt && evt.currentTarget) {
+                evt.currentTarget.classList.add("act");
+            }
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+
+        const sidemeu = document.getElementById("sidemenu");
+
+        function openmenu() {
+            sidemeu.style.right = "0";
+        }
+
+        function closemenu() {
+            sidemeu.style.right = "-170px";
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,780 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;500&display=swap');
+
+/* ## HEADER ## */
+
+* {
+    background-color: #021526;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#header {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow-x: clip;
+}
+
+.sidebar {
+    width: 100%;
+}
+
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3.5rem;
+    min-height: 15vh;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.list ul.arrange {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+
+.list ul li {
+    display: inline-block;
+    margin: 10px 20px;
+}
+
+.list li a {
+    position: relative;
+    text-decoration: none;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    color: #E2E2B6;
+}
+
+.list li a::after,
+.list .active::after {
+    content: "";
+    position: absolute;
+    background: #E2E2B6;
+    width: 100%;
+    height: .1rem;
+    left: 0;
+    bottom: -5px;
+    transform: scaleX(0);
+    transition: transform .1s;
+    transform-origin: bottom right;
+}
+
+.list li a:hover::after,
+.list .active::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+.icon-btn {
+    border: none;
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+}
+
+.close-item {
+    display: none;
+}
+
+/* ## HOME PAGE ## */
+
+.intro {
+    padding-top: 4rem;
+    color: #E2E2B6;
+}
+
+h1 {
+    margin-left: 1.5rem;
+    color: #6EACDA;
+}
+
+h3 {
+    margin-left: 1.5rem;
+}
+
+#content .intro .details {
+    font-size: 1rem;
+    line-height: 2rem;
+    margin: 0 0 2rem 1.5rem;
+}
+
+#content .intro p {
+    font-size: 1.1rem;
+}
+
+#content .intro span {
+    color: #b7d2e6;
+}
+
+.icons {
+    margin-top: 1.7rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.icons .fa-brands {
+    margin-left: 1.5rem;
+    color: white;
+    font-size: 2rem;
+    display: inline-block;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.icons .fa-brands:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+    color: #6EACDA;
+}
+
+#content {
+    padding-left: 10rem;
+    padding-top: 2rem;
+}
+
+.btn-link,
+button.tab-links {
+    font-family: 'Poppins', sans-serif;
+}
+
+.btn-link {
+    display: inline-block;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    margin-top: 1rem;
+    transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+    background-color: #6EACDA;
+    color: #021526;
+    border: .1rem solid #316892;
+    font-size: 1.2rem;
+    padding: .25rem .65rem;
+    border-radius: .3rem;
+    cursor: pointer;
+}
+
+.btn-link:hover {
+    transform: translateY(-5px);
+    background: transparent;
+    color: #6EACDA;
+}
+
+.circle {
+    aspect-ratio: 1;
+    position: absolute;
+    border-radius: 50%;
+    top: 55%;
+    left: 72%;
+    transform: translate(-50%, -50%);
+    width: min(26rem, 32vw);
+    background-image: url("../image/profile.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow:
+        0 0 1rem #E2E2B6,
+        inset 0 0 1rem #E2E2B6;
+}
+
+/* ## ABOUT SECTION ## */
+
+#about {
+    padding: 5rem 5rem;
+    color: #E2E2B6;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.col1 {
+    flex-basis: 35%;
+}
+
+.col1 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.col2 {
+    padding-left: 2rem;
+    flex-basis: 60%;
+}
+
+.title {
+    font-size: 45px;
+    font-weight: 450;
+    color: #d5e9f8;
+}
+
+p {
+    line-height: 2rem;
+    margin: 1.1rem 0;
+}
+
+.ab-list {
+    margin-top: 2rem;
+}
+
+.ab-list li {
+    font-size: .9rem;
+    list-style: none;
+}
+
+.ab-list li span {
+    color: #d5e9f8;
+}
+
+.col2 .ab {
+    font-size: .9rem;
+}
+
+.tab {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px 0 40px;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.tab-links {
+    background: transparent;
+    border: none;
+    color: #d5e9f8;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    position: relative;
+}
+
+.tab-links::after {
+    content: '';
+    width: 0;
+    height: 3px;
+    background: #d5e9f8;
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    transition: .2s;
+}
+
+.tab-links.act::after {
+    width: 50%;
+}
+
+.tab-contents ul li {
+    list-style: none;
+    margin: 10px 0;
+    font-size: .9rem;
+}
+
+.det {
+    font-size: 10px;
+    padding-left: 20rem;
+}
+
+.tab-contents ul li span {
+    color: #b7d2e6;
+    font-size: 1rem;
+}
+
+.tab-contents {
+    display: none;
+}
+
+.tab-contents.active-tab {
+    display: block;
+}
+
+/* ## ACHIEVEMENTS ## */
+
+.rows {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.column1 {
+    flex-basis: 60%;
+}
+
+.ach {
+    padding: 1.2rem 6rem;
+}
+
+.ach-list {
+    font-size: .9rem;
+    padding: 1.5rem 1rem;
+    color: #E2E2B6;
+}
+
+.ach-list li {
+    margin: 10px;
+}
+
+.ach-list ul li span {
+    color: #b7d2e6;
+    font-size: 1rem;
+}
+
+.column2 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.column2 {
+    padding-top: 6.5rem;
+    padding-left: 2rem;
+    flex-basis: 35%;
+}
+
+.proj-tit {
+    display: flex;
+    margin: 60px 0 40px;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 450;
+    color: #d5e9f8;
+}
+
+.proj-list {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 6rem;
+}
+
+.proj-list ul li {
+    color: #E2E2B6;
+    font-size: 1rem;
+    margin: 10px;
+}
+
+.proj-list ul li a {
+    color: #6EACDA;
+    text-decoration: none;
+}
+
+.proj-list ul li a:hover {
+    color: #E2E2B6;
+    text-decoration: underline;
+}
+
+/* ## CONTACT ME SECTION ## */
+
+#contact {
+    padding: 50px 10rem;
+}
+
+.contact-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-gap: 50px;
+    margin-top: 50px;
+}
+
+.contact-list div {
+    background-color: #316892;
+    padding: 40px;
+    border-radius: 10px;
+    transition: background-color 0.5s, transform 0.5s;
+}
+
+.contact-list div p,
+.contact-list div i,
+.contact-list div a {
+    background-color: transparent;
+}
+
+.contact-list div p {
+    color: #d5e9f8;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.contact-list div i {
+    color: #fff;
+    font-size: 50px;
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+
+.contact-list div a {
+    text-decoration: none;
+}
+
+.contact-list div:hover {
+    background-color: #EE66A6;
+    transform: translateY(-10px);
+}
+
+/* ## PROJECTS ## */
+
+.project {
+    margin-left: 10rem;
+    font-size: 15px;
+    font-weight: 350;
+    color: #d5e9f8;
+    font-family: 'Poppins', sans-serif;
+}
+
+.project h1 {
+    margin: 35px 210px 25px;
+}
+
+.project h3 {
+    color: #E2E2B6;
+}
+
+.project p {
+    margin-left: 47px;
+    color: #ffffffd7;
+    line-height: 2rem;
+    margin-top: 3rem;
+    font-size: 1rem;
+    font-weight: 450;
+}
+
+.project ul {
+    margin-top: 3rem;
+}
+
+.project li {
+    margin-left: 67px;
+    color: #ffffffd7;
+    line-height: 2rem;
+    font-size: 1rem;
+    font-weight: 450;
+}
+
+.project #link {
+    margin-top: 3rem;
+}
+
+.project #link a {
+    display: inline-block;
+    font-size: 1.1rem;
+    font-weight: 410;
+    color: #E2E2B6;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.project #link a:hover {
+    color: #6EACDA;
+    text-decoration: underline;
+    transform: translateY(-11px);
+}
+
+nav .icon-btn#on {
+    display: none;
+}
+
+/* ----------------- *** CSS FOR SMALL SCREEN *** ----------------- */
+
+@media only screen and (max-width: 765px) {
+    #content {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        padding-top: 2rem;
+    }
+
+    #content .intro {
+        padding-top: 1.5rem;
+    }
+
+    #content .intro h3 {
+        padding-top: 0.5rem;
+        font-size: 1rem;
+    }
+
+    #content .intro h1 {
+        font-size: 1.6rem;
+    }
+
+    #content .intro .details {
+        font-size: 0.85rem;
+        margin-bottom: 1rem;
+    }
+
+    #content .intro .details p {
+        line-height: 1.4rem;
+        font-size: 0.9rem;
+    }
+
+    .circle {
+        position: static;
+        transform: none;
+        width: 55vw;
+        max-width: 220px;
+        margin: 2rem auto 1rem;
+    }
+
+    .btn-link {
+        margin-top: 0.5rem;
+        font-size: 1rem;
+    }
+
+    .icons {
+        gap: 1.2rem;
+        margin-top: 1rem;
+    }
+
+    .icons .fa-brands {
+        font-size: 1.5rem;
+        margin-left: 0.5rem;
+    }
+
+    .close-item {
+        display: block;
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        margin: 0 !important;
+    }
+
+    .sidebar ul,
+    .sidebar ul li,
+    .sidebar ul li a {
+        background-color: #b7d2e6;
+    }
+
+    nav .icon-btn#on {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        position: fixed;
+        top: 18px;
+        right: 20px;
+        margin: 0;
+        padding: 6px 8px;
+        border-radius: 4px;
+        background-color: #011629;
+        color: #E2E2B6;
+        z-index: 3;
+    }
+
+    nav .icon-btn#on .fa-solid {
+        font-size: 25px;
+        color: #E2E2B6;
+        background-color: transparent;
+    }
+
+    nav ul {
+        position: fixed;
+        top: 0;
+        right: -170px;
+        width: 170px;
+        height: 100vh;
+        background-color: #b7d2e6;
+        z-index: 4;
+        padding-top: 5rem;
+        transition: right 0.5s;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 18px 25px;
+    }
+
+    .sidebar ul {
+        list-style: none;
+        padding: 5rem 0 0 0;
+        margin: 0;
+    }
+
+    .sidebar ul li a {
+        font-size: 1rem;
+        text-align: left;
+        color: #011629;
+        text-decoration: none;
+    }
+
+    .list li a::after,
+    .list .active::after {
+        background: #021526;
+    }
+
+    .close-item .icon-btn .fa-solid {
+        font-size: 25px;
+        color: #011629;
+        background-color: transparent;
+    }
+
+    #about {
+        padding: 2rem 1.5rem;
+    }
+
+    .row .col1 {
+        display: none;
+    }
+
+    .col2 {
+        padding-left: 0;
+        flex-basis: 100%;
+    }
+
+    .title {
+        text-decoration: underline;
+        padding-left: 0.5rem;
+        font-size: 24px;
+        font-weight: 450;
+        padding-bottom: .5rem;
+    }
+
+    .row .col2 .ab {
+        font-size: 0.8rem;
+        line-height: 1.4rem;
+        margin: .5rem 0;
+    }
+
+    .ab-list {
+        margin-top: 1.5rem;
+    }
+
+    .ab-list li {
+        font-size: 0.8rem;
+    }
+
+    .tab {
+        margin-bottom: 15px;
+        gap: 0.8rem;
+    }
+
+    .tab-links {
+        font-size: 0.95rem;
+    }
+
+    .tab-contents .det {
+        padding-left: 0.5rem;
+    }
+
+    .tab-contents ul li {
+        font-size: 0.75rem;
+    }
+
+    .tab-contents ul li span {
+        font-size: 0.85rem;
+    }
+
+    .column1 {
+        flex-basis: 100%;
+    }
+
+    .ach {
+        padding: 1.5rem 1rem 0;
+    }
+
+    .ach-list {
+        font-size: 0.8rem;
+        padding: 1rem 0.5rem 0;
+    }
+
+    .ach-list ul li {
+        font-size: 0.75rem;
+        margin: 8px;
+    }
+
+    .ach-list ul li span {
+        font-size: 0.85rem;
+    }
+
+    .container .column2 {
+        display: none;
+    }
+
+    .proj-tit {
+        margin: 40px 0 20px;
+        font-size: 1.1rem;
+        font-weight: 400;
+    }
+
+    .proj-list {
+        padding-left: 1.5rem;
+        padding-bottom: 3rem;
+        justify-content: flex-start;
+    }
+
+    .proj-list ul li {
+        font-size: 0.8rem;
+        margin: 7px;
+    }
+
+    #contact {
+        padding: 25px 1rem;
+    }
+
+    .contact-list {
+        margin-top: 30px;
+        grid-gap: 20px;
+    }
+
+    .contact-list div {
+        padding: 25px;
+        border-radius: 8px;
+    }
+
+    .contact-list div p {
+        font-weight: 400;
+        font-size: 14px;
+    }
+
+    .contact-list div i {
+        font-size: 36px;
+        margin-bottom: 12px;
+    }
+
+    .project {
+        margin-left: 1rem;
+        margin-right: 1rem;
+        font-size: 12px;
+        font-weight: 350;
+    }
+
+    .project h1 {
+        margin: 30px 0 15px;
+        font-size: 1.2rem;
+    }
+
+    .project p {
+        margin-left: 0;
+        line-height: 1.4rem;
+        margin-top: 1.5rem;
+        font-size: 0.8rem;
+    }
+
+    .project ul {
+        margin-top: 1.5rem;
+    }
+
+    .project li {
+        margin-left: 1rem;
+        line-height: 1.4rem;
+        font-size: 0.8rem;
+    }
+
+    .project #link a {
+        font-size: 0.9rem;
+    }
+}
